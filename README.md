@@ -30,3 +30,4 @@
 python3 scripts/radar.py scan
 python3 scripts/radar.py status
 ```
+小M写权限备份试点：验证后关闭，不合并。
